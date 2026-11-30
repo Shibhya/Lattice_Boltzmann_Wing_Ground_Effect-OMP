@@ -1,0 +1,12 @@
+# build products
+omp/lbm_wing_omp
+*.o
+# large simulation output (regenerate with the scripts)
+*.bin
+*.npz
+# local run folders
+results_*/
+results_gif/
+__pycache__/
+.DS_Store
+._*
