@@ -1,0 +1,34 @@
+/var/spool/slurm/d/job15077079/slurm_script: line 14: /home1/kaimal/lbm-env/bin/activate: No such file or directory
+##### Sweep, Re ~1200 (laminar) #####
+[run] h=12 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = 0.120   drag coeff C_d = 0.171   L/D = 0.70
+[run] h=20 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = 0.152   drag coeff C_d = 0.155   L/D = 0.98
+[run] h=30 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = 0.186   drag coeff C_d = 0.146   L/D = 1.27
+[run] h=60 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = 0.225   drag coeff C_d = 0.134   L/D = 1.67
+[run] h=45 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = 0.213   drag coeff C_d = 0.139   L/D = 1.54
+[run] h=6 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = -0.020   drag coeff C_d = 0.176   L/D = -0.11
+[run] h=120 aoa=4.0  Re=1200  nu=0.0067  grid=520x280  steps=6000
+       downforce coeff C_down = 0.242   drag coeff C_d = 0.130   L/D = 1.87
+##### Sweep, Re ~4800 (Smagorinsky LES) #####
+[run] h=30 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.277   drag coeff C_d = 0.112   L/D = 2.48
+[run] h=120 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.281   drag coeff C_d = 0.096   L/D = 2.93
+[run] h=6 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = -0.169   drag coeff C_d = 0.139   L/D = -1.22
+[run] h=60 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.248   drag coeff C_d = 0.098   L/D = 2.52
+[run] h=45 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.282   drag coeff C_d = 0.104   L/D = 2.70
+[run] h=12 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.173   drag coeff C_d = 0.138   L/D = 1.25
+[run] h=20 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.261   drag coeff C_d = 0.126   L/D = 2.07
+##### Single run with plots (h=12, AoA=4) #####
+[run] h=12 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000
+       downforce coeff C_down = 0.173   drag coeff C_d = 0.138   L/D = 1.25

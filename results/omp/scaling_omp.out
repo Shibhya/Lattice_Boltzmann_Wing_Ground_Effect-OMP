@@ -1,0 +1,25 @@
+make: 'lbm_wing_omp' is up to date.
+##### 1 threads #####
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=1000  threads=1  smag=0.120
+       downforce coeff C_down = 1.731 (+/- 0.510 oscillation)   drag coeff C_d = 0.289   L/D = 5.98
+       time 32.58 s   performance 17.9 MLUPS
+##### 2 threads #####
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=1000  threads=2  smag=0.120
+       downforce coeff C_down = 1.731 (+/- 0.510 oscillation)   drag coeff C_d = 0.289   L/D = 5.98
+       time 16.70 s   performance 34.9 MLUPS
+##### 4 threads #####
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=1000  threads=4  smag=0.120
+       downforce coeff C_down = 1.731 (+/- 0.510 oscillation)   drag coeff C_d = 0.289   L/D = 5.98
+       time 9.04 s   performance 64.4 MLUPS
+##### 8 threads #####
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=1000  threads=8  smag=0.120
+       downforce coeff C_down = 1.731 (+/- 0.510 oscillation)   drag coeff C_d = 0.289   L/D = 5.98
+       time 5.32 s   performance 109.5 MLUPS
+##### 16 threads #####
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=1000  threads=16  smag=0.120
+       downforce coeff C_down = 1.731 (+/- 0.510 oscillation)   drag coeff C_d = 0.289   L/D = 5.98
+       time 2.31 s   performance 251.8 MLUPS
+##### 32 threads #####
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=1000  threads=32  smag=0.120
+       downforce coeff C_down = 1.731 (+/- 0.510 oscillation)   drag coeff C_d = 0.289   L/D = 5.98
+       time 1.19 s   performance 491.3 MLUPS

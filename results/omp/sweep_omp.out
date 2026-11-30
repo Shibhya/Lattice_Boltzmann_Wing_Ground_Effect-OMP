@@ -1,0 +1,63 @@
+make: 'lbm_wing_omp' is up to date.
+##### Re ~4800 (tau 0.505, Smagorinsky), same grid as the Python run #####
+[run] h=4 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = -0.282 (+/- 0.198 oscillation)   drag coeff C_d = 0.125   L/D = -2.25
+       time 4.71 s   performance 185.3 MLUPS
+[run] h=6 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = -0.169 (+/- 0.118 oscillation)   drag coeff C_d = 0.139   L/D = -1.22
+       time 4.45 s   performance 196.4 MLUPS
+[run] h=8 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.071 (+/- 0.129 oscillation)   drag coeff C_d = 0.135   L/D = 0.53
+       time 4.30 s   performance 203.2 MLUPS
+[run] h=12 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.174 (+/- 0.147 oscillation)   drag coeff C_d = 0.138   L/D = 1.26
+       time 4.42 s   performance 197.5 MLUPS
+[run] h=16 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.228 (+/- 0.130 oscillation)   drag coeff C_d = 0.131   L/D = 1.74
+       time 4.35 s   performance 200.8 MLUPS
+[run] h=20 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.260 (+/- 0.132 oscillation)   drag coeff C_d = 0.126   L/D = 2.07
+       time 4.36 s   performance 200.5 MLUPS
+[run] h=30 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.277 (+/- 0.089 oscillation)   drag coeff C_d = 0.112   L/D = 2.47
+       time 4.47 s   performance 195.3 MLUPS
+[run] h=45 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.282 (+/- 0.066 oscillation)   drag coeff C_d = 0.104   L/D = 2.70
+       time 4.43 s   performance 197.1 MLUPS
+[run] h=60 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.249 (+/- 0.050 oscillation)   drag coeff C_d = 0.099   L/D = 2.53
+       time 4.58 s   performance 190.9 MLUPS
+[run] h=120 aoa=4.0  Re=4800  nu=0.0017  grid=520x280  steps=6000  threads=16  smag=0.120
+       downforce coeff C_down = 0.281 (+/- 0.043 oscillation)   drag coeff C_d = 0.096   L/D = 2.93
+       time 4.44 s   performance 196.9 MLUPS
+##### Higher Re: chord 160 on a 2x finer grid, Re ~9600 #####
+[run] h=8 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.010 (+/- 0.298 oscillation)   drag coeff C_d = 0.134   L/D = 0.07
+       time 34.31 s   performance 203.7 MLUPS
+[run] h=12 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.073 (+/- 0.247 oscillation)   drag coeff C_d = 0.126   L/D = 0.58
+       time 33.42 s   performance 209.1 MLUPS
+[run] h=16 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.183 (+/- 0.254 oscillation)   drag coeff C_d = 0.125   L/D = 1.47
+       time 33.88 s   performance 206.3 MLUPS
+[run] h=24 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.387 (+/- 0.329 oscillation)   drag coeff C_d = 0.136   L/D = 2.85
+       time 33.46 s   performance 208.8 MLUPS
+[run] h=32 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.381 (+/- 0.250 oscillation)   drag coeff C_d = 0.125   L/D = 3.05
+       time 34.31 s   performance 203.7 MLUPS
+[run] h=40 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.467 (+/- 0.268 oscillation)   drag coeff C_d = 0.125   L/D = 3.73
+       time 34.23 s   performance 204.1 MLUPS
+[run] h=60 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.443 (+/- 0.128 oscillation)   drag coeff C_d = 0.104   L/D = 4.25
+       time 33.54 s   performance 208.4 MLUPS
+[run] h=90 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.438 (+/- 0.074 oscillation)   drag coeff C_d = 0.093   L/D = 4.69
+       time 33.04 s   performance 211.6 MLUPS
+[run] h=120 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.430 (+/- 0.054 oscillation)   drag coeff C_d = 0.089   L/D = 4.85
+       time 33.59 s   performance 208.0 MLUPS
+[run] h=240 aoa=4.0  Re=9600  nu=0.0017  grid=1040x560  steps=12000  threads=16  smag=0.120
+       downforce coeff C_down = 0.409 (+/- 0.076 oscillation)   drag coeff C_d = 0.084   L/D = 4.85
+       time 34.28 s   performance 203.9 MLUPS
