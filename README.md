@@ -7,7 +7,7 @@ written first as a NumPy prototype and then as a C/OpenMP solver validated again
 The project asks a simple question: **how does downforce change as a wing gets closer to the road,
 and why does a low resolution simulation get the answer wrong?**
 
-<! -- After running omp/gif_omp.sl, copy results_gif/anim_re9600_h40.gif to results/omp/ -->
+<!-- After running omp/gif_omp.sl, copy results_gif/anim_re9600_h40.gif to results/omp/ -->
 ![Vortex shedding behind an inverted wing in ground effect](/anim_re9600_h40.gif)
 ![](/wing.jpeg)
 ---
