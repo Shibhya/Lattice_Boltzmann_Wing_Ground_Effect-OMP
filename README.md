@@ -8,7 +8,7 @@ The project asks a simple question: **how does downforce change as a wing gets c
 and why does a low-resolution simulation get the answer wrong?**
 
 <!-- After running omp/gif_omp.sl, copy results_gif/anim_re9600_h40.gif to results/omp/ -->
-![Vortex shedding behind an inverted wing in ground effect](results/omp/anim_re9600_h40.gif)
+![Vortex shedding behind an inverted wing in ground effect](/anim_re9600_h40.gif)
 
 ---
 
