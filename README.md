@@ -9,7 +9,7 @@ and why does a low-resolution simulation get the answer wrong?**
 
 <!-- After running omp/gif_omp.sl, copy results_gif/anim_re9600_h40.gif to results/omp/ -->
 ![Vortex shedding behind an inverted wing in ground effect](/anim_re9600_h40.gif)
-
+![](/wing.jpeg)
 ---
 
 ## Highlights
